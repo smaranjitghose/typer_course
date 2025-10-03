@@ -13,7 +13,7 @@ A **Command-Line Interface (CLI)** is a text-based interface where users interac
 CLIs excel at tasks requiring speed, precision, and automation. They're scriptable, pipeable, and perfect for remote server management where GUIs aren't available. For developers and technical users, CLIs often represent the most efficient way to work.
 
 
-<img src="https://github.com/smaranjitghose/typer_course/blob/master/images/Module%201/Typer -introtocli.jpg.png" width=700>
+<img src="https://github.com/smaranjitghose/typer_course/blob/master/images/Module%201/Typer%20-introtocli.png" width=700>
 
 ---
 
