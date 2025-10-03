@@ -24,17 +24,6 @@ wheels = [
 ]
 
 [[package]]
-name = "first-cli"
-version = "0.1.0"
-source = { virtual = "." }
-dependencies = [
-    { name = "typer" },
-]
-
-[package.metadata]
-requires-dist = [{ name = "typer", specifier = ">=0.19.2" }]
-
-[[package]]
 name = "markdown-it-py"
 version = "4.0.0"
 source = { registry = "https://pypi.org/simple" }
@@ -100,6 +89,17 @@ sdist = { url = "https://files.pythonhosted.org/packages/21/ca/950278884e2ca2054
 wheels = [
     { url = "https://files.pythonhosted.org/packages/00/22/35617eee79080a5d071d0f14ad698d325ee6b3bf824fc0467c03b30e7fa8/typer-0.19.2-py3-none-any.whl", hash = "sha256:755e7e19670ffad8283db353267cb81ef252f595aa6834a0d1ca9312d9326cb9", size = 46748, upload-time = "2025-09-23T09:47:46.777Z" },
 ]
+
+[[package]]
+name = "typercourse"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "typer" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "typer", specifier = ">=0.19.2" }]
 
 [[package]]
 name = "typing-extensions"
