@@ -13,7 +13,7 @@ A **Command-Line Interface (CLI)** is a text-based interface where users interac
 CLIs excel at tasks requiring speed, precision, and automation. They're scriptable, pipeable, and perfect for remote server management where GUIs aren't available. For developers and technical users, CLIs often represent the most efficient way to work.
 
 
-<img src="https://s3.ap-south-1.amazonaws.com/static.bytexl.app/uploads/43tfadctp/content/43y33btjb/Typer%20-introtocli.png" width=700>
+<img src="https://github.com/smaranjitghose/typer_course/blob/master/images/Module%201/Typer -introtocli.jpg.png" width=700>
 
 ---
 
@@ -24,7 +24,7 @@ The Python ecosystem offers several frameworks for building CLIs, each with diff
 
 ##### **1. argparse (Standard Library)**
 
-<img src="https://s3.ap-south-1.amazonaws.com/static.bytexl.app/uploads/43tfadctp/content/43y33btjb/argparse_logo.jpg" width=200>
+<img src="https://github.com/smaranjitghose/typer_course/blob/master/images/Module%201/argparse_logo.jpg" width=200>
 
 -   Built into Python's standard library
 -   Verbose and requires significant boilerplate
@@ -34,7 +34,7 @@ The Python ecosystem offers several frameworks for building CLIs, each with diff
 ##### **2. Click**
 
 
-<img src="https://s3.ap-south-1.amazonaws.com/static.bytexl.app/uploads/43tfadctp/content/43y33btjb/click_logo.png" width =200>
+<img src="https://github.com/smaranjitghose/typer_course/blob/master/images/Module%201/click_logo.png" width =200>
 
 
 -   Popular, mature framework with decorator-based syntax
@@ -45,7 +45,7 @@ The Python ecosystem offers several frameworks for building CLIs, each with diff
 ##### **3. Typer**
 
 
-<img src="https://s3.ap-south-1.amazonaws.com/static.bytexl.app/uploads/43tfadctp/content/43y33btjb/typer_logo.jpg.png" width=200>
+<img src="https://github.com/smaranjitghose/typer_course/blob/master/images/Module%201/typer_logo.jpg.png" width=200>
 
 
 -   Modern, built on top of Click
@@ -64,7 +64,7 @@ Typer solves this problem elegantly. It's a modern Python library that transform
 Unlike traditional CLI libraries that require verbose configuration and complex argument parsing logic, Typer takes a radically different approach: just add type hints to your existing functions, and let the library handle the rest.
 
 
-![](https://s3.ap-south-1.amazonaws.com/static.bytexl.app/uploads/43tfadctp/content/43y33btjb/typer-mod1.1.png)
+<img src="https://github.com/smaranjitghose/typer_course/blob/master/images/Module%201/typer-mod1.1.png">
 
 
 ----
@@ -229,7 +229,7 @@ uv init
 ```
 
 
-<img src="https://s3.ap-south-1.amazonaws.com/static.bytexl.app/uploads/43tfadctp/content/43y33w6rj/typer-uvinit.png" width=400>
+<img src="https://github.com/smaranjitghose/typer_course/blob/master/images/Module%201/typer-uvinit.png" width=400>
 
 ----
 
@@ -244,7 +244,7 @@ This creates the basic project structure but doesn't create a `.venv/` folder un
 uv add typer
 ```
 
-<img src="https://s3.ap-south-1.amazonaws.com/static.bytexl.app/uploads/43tfadctp/content/43y33w6rj/typer-uv%20add.png" width=600>
+<img src="https://github.com/smaranjitghose/typer_course/blob/master/images/Module%201/typer-uv%20add.png" width=600>
 
 
 ----------
@@ -292,7 +292,7 @@ python main.py Saachi
 Output: `Thanks Saachi for your response!`
 
 
-<img src ="https://s3.ap-south-1.amazonaws.com/static.bytexl.app/uploads/43tfadctp/content/43y33w6rj/first-cli.png" width=400>
+<img src ="https://github.com/smaranjitghose/typer_course/blob/master/images/Module%201/first-cli.png" width=400>
 
 ----
 
@@ -416,7 +416,7 @@ You are 30 years old!
 
 ##### **Output**
 
-
+<img src="https://github.com/smaranjitghose/typer_course/blob/master/images/Module%201/mod1-age.png">
 
 ----
 
